@@ -1,47 +1,83 @@
 [
   {
-    "titleTask": "pwncollege",
-    "timeOfTask": "10:00",
-    "placeofTask": "Home",
-    "noteOfTask": "PWN/REV",
-    "dayOfWeek": "Tue",
-    "layoutX": 235.0,
-    "layoutY": 310.5
-  },
-  {
-    "titleTask": "TryHackMe",
-    "timeOfTask": "10:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Advent to Cypher",
+    "titleTask": "Event",
+    "timeOfTask": "7:00",
+    "placeofTask": "GĐ3",
+    "noteOfTask": "Note",
     "dayOfWeek": "Sun",
     "layoutX": 1185.0,
-    "layoutY": 292.5
+    "layoutY": 90.0
   },
   {
-    "titleTask": "Udemy",
-    "timeOfTask": "10:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Assembly",
-    "dayOfWeek": "Thu",
-    "layoutX": 615.0,
-    "layoutY": 311.5
+    "titleTask": "Event",
+    "timeOfTask": "9:50",
+    "placeofTask": "GĐ3",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Sun",
+    "layoutX": 1185.0,
+    "layoutY": 203.33333333333331
   },
   {
-    "titleTask": "Sửa lại web cá nhân",
-    "timeOfTask": "10:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Lỗi HTTPS\nCập nhật thành tích",
-    "dayOfWeek": "Sat",
-    "layoutX": 995.0,
-    "layoutY": 295.5
+    "titleTask": "Event",
+    "timeOfTask": "13:30",
+    "placeofTask": "GĐ3",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Sun",
+    "layoutX": 1185.0,
+    "layoutY": 350.0
   },
   {
-    "titleTask": "ScheAsist",
-    "timeOfTask": "10:00",
+    "titleTask": "Event",
+    "timeOfTask": "16:20",
+    "placeofTask": "GĐ3",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Sun",
+    "layoutX": 1185.0,
+    "layoutY": 463.3333333333333
+  },
+  {
+    "titleTask": "PWN College",
+    "timeOfTask": "15:00",
     "placeofTask": "Home",
     "noteOfTask": "Note",
     "dayOfWeek": "Wed",
     "layoutX": 425.0,
-    "layoutY": 310.5
+    "layoutY": 410.0
+  },
+  {
+    "titleTask": "Try Hack Me",
+    "timeOfTask": "15:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Advant to Cyber",
+    "dayOfWeek": "Tue",
+    "layoutX": 235.0,
+    "layoutY": 410.0
+  },
+  {
+    "titleTask": "Udemy",
+    "timeOfTask": "15:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Thu",
+    "layoutX": 615.0,
+    "layoutY": 410.0
+  },
+  {
+    "titleTask": "Cập nhật Web",
+    "timeOfTask": "10:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Thành tích\nApp tự làm",
+    "dayOfWeek": "Sat",
+    "layoutX": 995.0,
+    "layoutY": 210.0
+  },
+  {
+    "titleTask": "Event",
+    "timeOfTask": "20:00",
+    "placeofTask": "GĐ3",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Sun",
+    "layoutX": 1185.0,
+    "layoutY": 610.0
   }
 ]

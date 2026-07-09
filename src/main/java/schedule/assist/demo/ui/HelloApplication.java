@@ -36,7 +36,7 @@ public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) {
         root = new AnchorPane();
-        root.setStyle("-fx-background-color: #0A192F;");
+        root.setStyle("-fx-background-color: #64748B;");
 
         TaskService taskService = new TaskServiceImpl(root, taskRepository, taskList);
 

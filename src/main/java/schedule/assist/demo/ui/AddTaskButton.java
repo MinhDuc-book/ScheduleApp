@@ -12,29 +12,22 @@ public class AddTaskButton extends Button {
 
     private static final double BUTTON_SIZE = 55.0;
 
-    // ── Màu accent xanh lá — khác với cyan của task và tím của home ──
     private final String DEFAULT_STYLE =
-            "-fx-background-color: #0D2137;" +   // nền tối giống task
+            "-fx-background-color: #BBBBBB;" +
                     "-fx-background-radius: 30;" +
-                    "-fx-text-fill: #39FF14;" +           // chữ xanh lá neon
+                    "-fx-text-fill: #000000;" +
                     "-fx-font-size: 28;" +
                     "-fx-font-weight: bold;" +
                     "-fx-cursor: hand;" +
-                    "-fx-border-color: #39FF14;" +        // viền xanh lá
-                    "-fx-border-radius: 30;" +
-                    "-fx-border-width: 1.5;" +
                     "-fx-padding: 0;";
 
     private final String HOVER_STYLE =
-            "-fx-background-color: #0D2137;" +
+            "-fx-background-color: #A0A0A0;" +
                     "-fx-background-radius: 30;" +
-                    "-fx-text-fill: #39FF14;" +
+                    "-fx-text-fill: #000000;" +
                     "-fx-font-size: 28;" +
                     "-fx-font-weight: bold;" +
                     "-fx-cursor: hand;" +
-                    "-fx-border-color: #39FF14;" +
-                    "-fx-border-radius: 30;" +
-                    "-fx-border-width: 1.5;" +
                     "-fx-padding: 0;";
 
     public AddTaskButton(TaskService taskService) {
@@ -47,7 +40,6 @@ public class AddTaskButton extends Button {
 
         // ── Glow xanh lá khi bình thường ─────────────────────────
         DropShadow defaultGlow = new DropShadow();
-        defaultGlow.setColor(Color.web("#39FF14", 0.6));
         defaultGlow.setOffsetX(0);
         defaultGlow.setOffsetY(0);
         defaultGlow.setRadius(15);
@@ -56,7 +48,6 @@ public class AddTaskButton extends Button {
 
         // ── Glow mạnh hơn khi hover ───────────────────────────────
         DropShadow hoverGlow = new DropShadow();
-        hoverGlow.setColor(Color.web("#39FF14", 0.9));
         hoverGlow.setOffsetX(0);
         hoverGlow.setOffsetY(0);
         hoverGlow.setRadius(25);
@@ -64,19 +55,19 @@ public class AddTaskButton extends Button {
 
         this.setOnMouseEntered(e -> {
             this.setStyle(HOVER_STYLE);
-            this.setEffect(hoverGlow); // ✅ glow mạnh hơn khi hover
+            this.setEffect(hoverGlow); //
         });
 
         this.setOnMouseExited(e -> {
             this.setStyle(DEFAULT_STYLE);
-            this.setEffect(defaultGlow); // ✅ về glow bình thường
+            this.setEffect(defaultGlow); //
         });
 
         // ── Tạo task mới ở giữa màn hình ─────────────────────────
         this.setOnAction(e -> {
             Task task = taskService.createTask();
             task.setLayoutX(SCREEN_W / 2 - 100);
-            task.setLayoutY(SCREEN_H / 2);
+            task.setLayoutY(SCREEN_H + 70);
         });
     }
 }

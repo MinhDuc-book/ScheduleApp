@@ -30,37 +30,27 @@ public class Week {
 
     private VBox createDayCard(String dayName) {
         VBox card = new VBox(10);
-        card.setPrefSize(180, 750);
+        card.setPrefSize(180, 670);
         card.setMaxWidth(Double.MAX_VALUE);
         card.setAlignment(Pos.TOP_CENTER);
         card.setStyle(
-                "-fx-background-color: #2A3D4AFF;" +
+                "-fx-background-color: #BBBBBB;" +
                         "-fx-background-radius: 10;" +
-                        "-fx-border-color: #00E8FF;" +   // viền cyan giống task
-                        "-fx-border-radius: 10;" +
-                        "-fx-border-width: 1;" +
                         "-fx-padding: 10;"
         );
 
         // ── Glow effect cho viền ──────────────────────────────
         DropShadow glow = new DropShadow();
-        glow.setColor(Color.web("#00E8FF", 0.5)); // cyan, 50% opacity
         glow.setOffsetX(0);
-        glow.setOffsetY(0);
-        glow.setRadius(15);
-        glow.setSpread(0.2); // nhẹ hơn task (task là 0.9) để không bị chói
+        glow.setOffsetY(5);
+        glow.setRadius(14);
+        glow.setSpread(0.0);
         card.setEffect(glow);
 
         Label label = new Label(dayName);
-        label.setStyle("-fx-font-weight: bold; -fx-font-size: 14px; -fx-text-fill: white;");
+        label.setStyle("-fx-font-weight: bold; -fx-font-size: 14px; -fx-text-fill: #000000;");
 
         card.getChildren().add(label);
         return card;
     }
 }
-
-// tao the moi, lay du lieu tu the cu
-// in the moi ra 1 toa do moi
-// chinh sua tren do roi cap nhat
-// tra nhung gia tri do cho the cu
-// quay ve vi tri the cu
