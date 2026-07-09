@@ -52,7 +52,7 @@ public class HelloApplication extends Application {
         }
 
         //vị trí ban đầu của nút
-        buttonAddTask.setLayoutX(1370);
+        buttonAddTask.setLayoutX(1360);
         buttonAddTask.setLayoutY(SCREEN_H - 550);
         root.getChildren().add(buttonAddTask);
 
