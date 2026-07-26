@@ -8,6 +8,7 @@ import org.controlsfx.control.ListSelectionView;
 import schedule.assist.demo.ui.Task;
 import schedule.assist.demo.model.TaskModel;
 import schedule.assist.demo.repository.TaskRepository;
+import schedule.assist.demo.ui.TaskEditor;
 
 import javax.swing.*;
 import java.util.ArrayList;
@@ -35,9 +36,15 @@ public class TaskServiceImpl implements TaskService {
 
     private double timeToY(String time) {
         int minutes = timeToMinute(time);
-        double pixelPerMinute = (minutes - START_HOUR*60) / ((END_HOUR - START_HOUR)*60);
+        double pixelPerMinute = (minutes - START_HOUR * 60) / ((END_HOUR - START_HOUR) * 60);
 
         return COL_TOP + (COL_END * pixelPerMinute);
+    }
+
+    private void openEditor(Task t) {
+        t.isEditing = true;
+        root.getChildren().remove(t);
+        new TaskEditor(t, root).expandToEdit();
     }
 
     private void reflowColumn(String dayOfWeek) {
@@ -62,10 +69,7 @@ public class TaskServiceImpl implements TaskService {
 
                     // Hiện Alert
                     showConflictAlert(t, t1,dayOfWeek);
-
-                    root.getChildren().remove(t);
-                    taskList.remove(t);
-                    saveAll();
+                    openEditor(t);
                     return;
                 }
             }

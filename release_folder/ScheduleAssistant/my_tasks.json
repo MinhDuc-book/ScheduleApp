@@ -4,8 +4,8 @@
     "timeOfTask": "7:00",
     "placeofTask": "GĐ3",
     "noteOfTask": "Note",
-    "dayOfWeek": "Mon",
-    "layoutX": 25.0,
+    "dayOfWeek": "Sun",
+    "layoutX": 1165.0,
     "layoutY": 90.0
   },
   {
@@ -13,8 +13,8 @@
     "timeOfTask": "9:50",
     "placeofTask": "GĐ3",
     "noteOfTask": "Note",
-    "dayOfWeek": "Mon",
-    "layoutX": 25.0,
+    "dayOfWeek": "Sun",
+    "layoutX": 1165.0,
     "layoutY": 203.33333333333331
   },
   {
@@ -22,8 +22,8 @@
     "timeOfTask": "13:30",
     "placeofTask": "GĐ3",
     "noteOfTask": "Note",
-    "dayOfWeek": "Mon",
-    "layoutX": 25.0,
+    "dayOfWeek": "Sun",
+    "layoutX": 1165.0,
     "layoutY": 350.0
   },
   {
@@ -31,53 +31,143 @@
     "timeOfTask": "16:20",
     "placeofTask": "GĐ3",
     "noteOfTask": "Note",
-    "dayOfWeek": "Mon",
-    "layoutX": 25.0,
+    "dayOfWeek": "Sun",
+    "layoutX": 1165.0,
     "layoutY": 463.3333333333333
   },
   {
-    "titleTask": "PWN College",
+    "titleTask": "Udemy",
     "timeOfTask": "15:00",
     "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Wed",
-    "layoutX": 405.0,
+    "noteOfTask": "",
+    "dayOfWeek": "Tue",
+    "layoutX": 215.0,
     "layoutY": 410.0
   },
   {
     "titleTask": "Try Hack Me",
     "timeOfTask": "15:00",
     "placeofTask": "Home",
-    "noteOfTask": "Advant to Cyber",
-    "dayOfWeek": "Tue",
-    "layoutX": 215.0,
+    "noteOfTask": "",
+    "dayOfWeek": "Thu",
+    "layoutX": 595.0,
     "layoutY": 410.0
   },
   {
     "titleTask": "Udemy",
     "timeOfTask": "15:00",
     "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Thu",
-    "layoutX": 595.0,
+    "noteOfTask": "Assembly",
+    "dayOfWeek": "Wed",
+    "layoutX": 405.0,
     "layoutY": 410.0
   },
   {
-    "titleTask": "Cập nhật Web",
-    "timeOfTask": "10:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Thành tích\nApp tự làm",
-    "dayOfWeek": "Sat",
-    "layoutX": 975.0,
-    "layoutY": 210.0
-  },
-  {
-    "titleTask": "Event",
+    "titleTask": "Youtube",
     "timeOfTask": "20:00",
-    "placeofTask": "GĐ3",
+    "placeofTask": "Home",
     "noteOfTask": "Note",
     "dayOfWeek": "Mon",
     "layoutX": 25.0,
     "layoutY": 610.0
+  },
+  {
+    "titleTask": "Youtube",
+    "timeOfTask": "20:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Cookie hân hoan",
+    "dayOfWeek": "Wed",
+    "layoutX": 405.0,
+    "layoutY": 610.0
+  },
+  {
+    "titleTask": "PWN College",
+    "timeOfTask": "15:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Binary Exploitation",
+    "dayOfWeek": "Fri",
+    "layoutX": 785.0,
+    "layoutY": 410.0
+  },
+  {
+    "titleTask": "Youtube",
+    "timeOfTask": "20:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Thu",
+    "layoutX": 595.0,
+    "layoutY": 610.0
+  },
+  {
+    "titleTask": "Hệ điều hành",
+    "timeOfTask": "15:00",
+    "placeofTask": "Home",
+    "noteOfTask": "",
+    "dayOfWeek": "Mon",
+    "layoutX": 25.0,
+    "layoutY": 410.0
+  },
+  {
+    "titleTask": "Thực hành CTF",
+    "timeOfTask": "15:00",
+    "placeofTask": "Home",
+    "noteOfTask": "1.pico, meta, pwnable, portswigger\n2. Mỗi tuần 1 nền tảng, mỗi nền tảng 2-3 bài",
+    "dayOfWeek": "Sat",
+    "layoutX": 975.0,
+    "layoutY": 410.0
+  },
+  {
+    "titleTask": "Try Hack Me",
+    "timeOfTask": "20:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Tue",
+    "layoutX": 215.0,
+    "layoutY": 610.0
+  },
+  {
+    "titleTask": "Xem lại CTF",
+    "timeOfTask": "20:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Sat",
+    "layoutX": 975.0,
+    "layoutY": 610.0
+  },
+  {
+    "titleTask": "Try Hack Me",
+    "timeOfTask": "20:00",
+    "placeofTask": "Home",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Fri",
+    "layoutX": 785.0,
+    "layoutY": 610.0
+  },
+  {
+    "titleTask": "Event",
+    "timeOfTask": "00:00",
+    "placeofTask": "GĐ3",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Thu",
+    "layoutX": 595.0,
+    "layoutY": -190.0
+  },
+  {
+    "titleTask": "Event",
+    "timeOfTask": "00:00",
+    "placeofTask": "GĐ3",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Wed",
+    "layoutX": 405.0,
+    "layoutY": -190.0
+  },
+  {
+    "titleTask": "Event",
+    "timeOfTask": "00:01",
+    "placeofTask": "GĐ3",
+    "noteOfTask": "Note",
+    "dayOfWeek": "Thu",
+    "layoutX": 595.0,
+    "layoutY": -189.33333333333331
   }
 ]

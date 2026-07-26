@@ -12,7 +12,7 @@ import java.time.format.DateTimeFormatter;
 
 public class Week {
 
-    private final String[] dayNames = {"Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7", "Chủ Nhật"};
+    private final String[] dayNames = {"Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"};
 
     public HBox createWeekView() {
         HBox weekRow = new HBox(10);
@@ -75,21 +75,7 @@ public class Week {
                         "-fx-font-weight: " + (isToday ? "bold" : "normal") + ";"
         );
 
-        // Badge "Hôm nay" nếu là ngày hiện tại
-        if (isToday) {
-            Label badge = new Label("Hôm nay");
-            badge.setStyle(
-                    "-fx-background-color: #4A90E2;" +
-                            "-fx-text-fill: white;" +
-                            "-fx-font-size: 10px;" +
-                            "-fx-font-weight: bold;" +
-                            "-fx-background-radius: 8;" +
-                            "-fx-padding: 2 8;"
-            );
-            card.getChildren().addAll(dayLabel, dateLabel, badge);
-        } else {
-            card.getChildren().addAll(dayLabel, dateLabel);
-        }
+        card.getChildren().addAll(dayLabel, dateLabel);
 
         return card;
     }

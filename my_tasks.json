@@ -13,8 +13,8 @@
     "timeOfTask": "10:00",
     "placeofTask": "Home",
     "noteOfTask": "Advent to Cypher",
-    "dayOfWeek": "Wed",
-    "layoutX": 405.0,
+    "dayOfWeek": "Fri",
+    "layoutX": 785.0,
     "layoutY": 210.0
   },
   {
@@ -82,20 +82,20 @@
   },
   {
     "titleTask": "Event",
-    "timeOfTask": "10:00",
+    "timeOfTask": "10:50",
     "placeofTask": "GĐ3",
     "noteOfTask": "Note",
     "dayOfWeek": "Sat",
     "layoutX": 975.0,
-    "layoutY": 210.0
+    "layoutY": 243.33333333333334
   },
   {
     "titleTask": "Event",
-    "timeOfTask": "10:00",
+    "timeOfTask": "11:00",
     "placeofTask": "GĐ3",
     "noteOfTask": "Note",
-    "dayOfWeek": "Fri",
-    "layoutX": 785.0,
-    "layoutY": 210.0
+    "dayOfWeek": "Thu",
+    "layoutX": 595.0,
+    "layoutY": 250.0
   }
 ]
