@@ -1,155 +1,42 @@
 [
   {
-    "titleTask": "An toàn và ANM",
-    "timeOfTask": "13:30",
-    "placeofTask": "406 - B - GĐ4",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Fri",
-    "layoutX": 785.0,
-    "layoutY": 350.0
+    "id": "09888ac3-b6bf-4a9f-a01b-4eb8f091ef48",
+    "titleTask": "OS",
+    "timeOfTask": "10:00",
+    "placeofTask": "GĐ4",
+    "noteOfTask": "Kiểm tra bài 3",
+    "dayOfWeek": "Mon",
+    "layoutX": 25.0,
+    "layoutY": 210.0
   },
   {
+    "id": "75457456-76fc-46d4-8c59-917ad3b4ea41",
     "titleTask": "OS",
     "timeOfTask": "16:20",
-    "placeofTask": "110 - B -GĐ4",
-    "noteOfTask": "Note",
+    "placeofTask": "GĐ4",
+    "noteOfTask": "Kiểm tra CK",
     "dayOfWeek": "Wed",
     "layoutX": 405.0,
     "layoutY": 463.3333333333333
   },
   {
-    "titleTask": "pwncollege/CyberEdu",
-    "timeOfTask": "20:00",
-    "placeofTask": "Home",
-    "noteOfTask": "pwn.college: ROP -\u003e Heap\nTHM: LinuxPrivEsc -\u003e Memory Analysis\nLập trình: xử lí string, tư duy thuật toán cơ bản",
-    "dayOfWeek": "Tue",
-    "layoutX": 215.0,
-    "layoutY": 610.0
-  },
-  {
-    "titleTask": "Mạng không dây",
+    "id": "0e2074a8-17d5-47d6-8cc9-d4fa488d44e6",
+    "titleTask": "Wireless Network",
     "timeOfTask": "10:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Thu",
-    "layoutX": 595.0,
-    "layoutY": 210.0
-  },
-  {
-    "titleTask": "pwncollege/CyberEdu",
-    "timeOfTask": "14:00",
-    "placeofTask": "Home",
-    "noteOfTask": "pwn.college: ROP -\u003e Heap\nTHM: LinuxPrivEsc -\u003e Memory Analysis\nLập trình: xử lí string, tư duy thuật toán cơ bản",
-    "dayOfWeek": "Tue",
-    "layoutX": 215.0,
-    "layoutY": 370.0
-  },
-  {
-    "titleTask": "OS",
-    "timeOfTask": "10:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Wed",
-    "layoutX": 405.0,
-    "layoutY": 210.0
-  },
-  {
-    "titleTask": "An toàn ANM",
-    "timeOfTask": "20:00",
-    "placeofTask": "Home",
-    "noteOfTask": "pwn.college: ROP -\u003e Heap\nTHM: LinuxPrivEsc -\u003e Memory Analysis\nLập trình: xử lí string, tư duy thuật toán cơ bản",
-    "dayOfWeek": "Sat",
-    "layoutX": 975.0,
-    "layoutY": 610.0
-  },
-  {
-    "titleTask": "OS",
-    "timeOfTask": "14:00",
-    "placeofTask": "Home",
-    "noteOfTask": "pwn.college: ROP -\u003e Heap\nTHM: LinuxPrivEsc -\u003e Memory Analysis\nLập trình: xử lí string, tư duy thuật toán cơ bản",
-    "dayOfWeek": "Thu",
-    "layoutX": 595.0,
-    "layoutY": 370.0
-  },
-  {
-    "titleTask": "Mạng không dây",
-    "timeOfTask": "10:00",
-    "placeofTask": "507 - B - GĐ4",
-    "noteOfTask": "Note",
+    "placeofTask": "GĐ4",
+    "noteOfTask": "",
     "dayOfWeek": "Fri",
     "layoutX": 785.0,
     "layoutY": 210.0
   },
   {
-    "titleTask": "OS",
-    "timeOfTask": "20:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Thu",
-    "layoutX": 595.0,
-    "layoutY": 610.0
-  },
-  {
-    "titleTask": "ATANM",
-    "timeOfTask": "20:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Wed",
-    "layoutX": 405.0,
-    "layoutY": 610.0
-  },
-  {
-    "titleTask": "TTHCM",
-    "timeOfTask": "20:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Sun",
-    "layoutX": 1165.0,
-    "layoutY": 610.0
-  },
-  {
-    "titleTask": "TTHCM",
-    "timeOfTask": "20:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
+    "id": "7464330d-db7c-49fc-a2f1-c34492875236",
+    "titleTask": "Network safety and security",
+    "timeOfTask": "13:30",
+    "placeofTask": "GĐ4",
+    "noteOfTask": "",
     "dayOfWeek": "Fri",
     "layoutX": 785.0,
-    "layoutY": 610.0
-  },
-  {
-    "titleTask": "OS",
-    "timeOfTask": "10:00",
-    "placeofTask": "101 - B - GĐ4",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Mon",
-    "layoutX": 25.0,
-    "layoutY": 210.0
-  },
-  {
-    "titleTask": "Mạng không dây",
-    "timeOfTask": "20:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Mon",
-    "layoutX": 25.0,
-    "layoutY": 610.0
-  },
-  {
-    "titleTask": "THM/HTB",
-    "timeOfTask": "10:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Sat",
-    "layoutX": 975.0,
-    "layoutY": 210.0
-  },
-  {
-    "titleTask": "THM/HTB",
-    "timeOfTask": "14:00",
-    "placeofTask": "Home",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Sat",
-    "layoutX": 975.0,
-    "layoutY": 370.0
+    "layoutY": 350.0
   }
 ]
