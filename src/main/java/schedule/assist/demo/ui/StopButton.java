@@ -1,69 +1,19 @@
 package schedule.assist.demo.ui;
 
+import javafx.application.Platform;
 import javafx.scene.control.Button;
-import javafx.scene.effect.DropShadow;
-import javafx.scene.paint.Color;
+import javafx.scene.control.Tooltip;
 import schedule.assist.demo.service.TaskService;
-
-import static schedule.assist.demo.ui.HelloApplication.SCREEN_H;
-import static schedule.assist.demo.ui.HelloApplication.SCREEN_W;
 
 public class StopButton extends Button {
 
-    private static final double BUTTON_SIZE = 100.0;
-
-    private final String DEFAULT_STYLE =
-            "-fx-background-color: #00E8FF;" +
-                    "-fx-background-radius: 30;" +
-                    "-fx-text-fill: #000000;" +
-                    "-fx-font-size: 36;" +
-                    "-fx-font-weight: bold;" +
-                    "-fx-cursor: hand;" +
-                    "-fx-padding: 0;";
-
-    private final String HOVER_STYLE =
-            "-fx-background-color: #00E8FF;" +
-                    "-fx-background-radius: 30;" +
-                    "-fx-text-fill: #000000;" +
-                    "-fx-font-size: 40;" +
-                    "-fx-font-weight: bold;" +
-                    "-fx-cursor: hand;" +
-                    "-fx-padding: 0;";
-
     public StopButton(TaskService taskService) {
-        super("X");
-
-        this.setMinSize(BUTTON_SIZE, BUTTON_SIZE);
-        this.setMaxSize(BUTTON_SIZE, BUTTON_SIZE);
-
-        this.setStyle(DEFAULT_STYLE);
-
-        DropShadow defaultGlow = new DropShadow();
-        defaultGlow.setOffsetX(0);
-        defaultGlow.setOffsetY(0);
-        defaultGlow.setRadius(15);
-        defaultGlow.setSpread(0.3);
-        this.setEffect(defaultGlow);
-
-        DropShadow hoverGlow = new DropShadow();
-        hoverGlow.setOffsetX(0);
-        hoverGlow.setOffsetY(0);
-        hoverGlow.setRadius(25);
-        hoverGlow.setSpread(0.5);
-
-        this.setOnMouseEntered(e -> {
-            this.setStyle(HOVER_STYLE);
-            this.setEffect(hoverGlow); //
-        });
-
-        this.setOnMouseExited(e -> {
-            this.setStyle(DEFAULT_STYLE);
-            this.setEffect(defaultGlow); //
-        });
-
+        super("Save & Exit");
+        this.getStyleClass().add("btn-secondary");
+        this.setTooltip(new Tooltip("Save all tasks and close Schedule Assistant"));
         this.setOnAction(e -> {
             taskService.saveAll();
-            System.exit(0);
+            Platform.exit();
         });
     }
 }

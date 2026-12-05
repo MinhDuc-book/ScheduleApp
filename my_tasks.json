@@ -1,5 +1,6 @@
 [
   {
+    "id": "15fd2201-9181-4404-9cce-0241c434afe6",
     "titleTask": "OS",
     "timeOfTask": "9:50",
     "placeofTask": "GĐ4",
@@ -9,15 +10,7 @@
     "layoutY": 203.33333333333331
   },
   {
-    "titleTask": "Thực hành HĐH",
-    "timeOfTask": "13:30",
-    "placeofTask": "GĐ4",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Mon",
-    "layoutX": 25.0,
-    "layoutY": 350.0
-  },
-  {
+    "id": "65e20f3e-d8f1-425f-9367-a39a6656ee01",
     "titleTask": "An toàn và ANM",
     "timeOfTask": "13:30",
     "placeofTask": "GĐ4",
@@ -27,15 +20,7 @@
     "layoutY": 350.0
   },
   {
-    "titleTask": "Thực hành HĐH",
-    "timeOfTask": "9:50",
-    "placeofTask": "GĐ4",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Thu",
-    "layoutX": 595.0,
-    "layoutY": 203.33333333333331
-  },
-  {
+    "id": "3a37f90d-5c3d-4e90-b0ca-99c3bbfb35a1",
     "titleTask": "OS",
     "timeOfTask": "16:20",
     "placeofTask": "GĐ4",
@@ -45,6 +30,7 @@
     "layoutY": 463.3333333333333
   },
   {
+    "id": "526d8c56-33b3-4617-997b-60224f36c768",
     "titleTask": "Event",
     "timeOfTask": "14:00",
     "placeofTask": "Home",
@@ -54,6 +40,7 @@
     "layoutY": 370.0
   },
   {
+    "id": "e4f04582-b252-48a7-a2d0-12f39a04bed2",
     "titleTask": "OS",
     "timeOfTask": "20:00",
     "placeofTask": "Home",
@@ -63,6 +50,7 @@
     "layoutY": 610.0
   },
   {
+    "id": "f4be1c64-5100-4280-97b2-1d9cd30f4275",
     "titleTask": "Mạng không dây",
     "timeOfTask": "10:00",
     "placeofTask": "Home",
@@ -72,6 +60,7 @@
     "layoutY": 210.0
   },
   {
+    "id": "fd2eb89f-d1db-4ac8-ab1f-c52a85c441bf",
     "titleTask": "OS",
     "timeOfTask": "20:00",
     "placeofTask": "Home",
@@ -81,6 +70,7 @@
     "layoutY": 610.0
   },
   {
+    "id": "83a431ff-f085-4fb1-a85f-2dad22ab7194",
     "titleTask": "Event",
     "timeOfTask": "10:00",
     "placeofTask": "Home",
@@ -90,6 +80,7 @@
     "layoutY": 210.0
   },
   {
+    "id": "216cbe3e-27a4-451e-8fe4-ab417a719902",
     "titleTask": "Event",
     "timeOfTask": "20:00",
     "placeofTask": "Home",
@@ -99,6 +90,7 @@
     "layoutY": 610.0
   },
   {
+    "id": "19fca066-6cae-4873-9cf6-65970514ee3d",
     "titleTask": "Event",
     "timeOfTask": "14:00",
     "placeofTask": "Home",
@@ -108,24 +100,7 @@
     "layoutY": 370.0
   },
   {
-    "titleTask": "Tư tưởng HCM",
-    "timeOfTask": "16:20",
-    "placeofTask": "GĐ4",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Mon",
-    "layoutX": 25.0,
-    "layoutY": 463.3333333333333
-  },
-  {
-    "titleTask": "Thực hành HĐH",
-    "timeOfTask": "13:30",
-    "placeofTask": "GĐ4",
-    "noteOfTask": "Note",
-    "dayOfWeek": "Wed",
-    "layoutX": 405.0,
-    "layoutY": 350.0
-  },
-  {
+    "id": "f8d684b1-8321-4103-a142-731f52a52c27",
     "titleTask": "Mạng không dây",
     "timeOfTask": "09:50",
     "placeofTask": "GĐ3",
@@ -135,6 +110,7 @@
     "layoutY": 203.33333333333331
   },
   {
+    "id": "0cb4c5d3-e658-4dca-80af-5985c1c129f5",
     "titleTask": "An toàn và ANM",
     "timeOfTask": "20:00",
     "placeofTask": "Home",
@@ -144,6 +120,7 @@
     "layoutY": 610.0
   },
   {
+    "id": "5df613ee-da12-4d25-b3eb-abb513fbf4ef",
     "titleTask": "Event",
     "timeOfTask": "20:00",
     "placeofTask": "Home",
@@ -153,6 +130,7 @@
     "layoutY": 610.0
   },
   {
+    "id": "e68f1750-4822-442f-86f8-3c2680c4a2ae",
     "titleTask": "Event",
     "timeOfTask": "20:00",
     "placeofTask": "Home",
@@ -162,6 +140,7 @@
     "layoutY": 610.0
   },
   {
+    "id": "70c7d6fc-d0bf-4d3f-88ef-d36cf751b788",
     "titleTask": "Event",
     "timeOfTask": "20:00",
     "placeofTask": "Home",
