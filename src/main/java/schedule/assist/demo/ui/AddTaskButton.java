@@ -38,7 +38,6 @@ public class AddTaskButton extends Button {
 
         this.setStyle(DEFAULT_STYLE);
 
-        // ── Glow xanh lá khi bình thường ─────────────────────────
         DropShadow defaultGlow = new DropShadow();
         defaultGlow.setOffsetX(0);
         defaultGlow.setOffsetY(0);
@@ -46,7 +45,6 @@ public class AddTaskButton extends Button {
         defaultGlow.setSpread(0.3);
         this.setEffect(defaultGlow);
 
-        // ── Glow mạnh hơn khi hover ───────────────────────────────
         DropShadow hoverGlow = new DropShadow();
         hoverGlow.setOffsetX(0);
         hoverGlow.setOffsetY(0);
@@ -63,7 +61,6 @@ public class AddTaskButton extends Button {
             this.setEffect(defaultGlow); //
         });
 
-        // ── Tạo task mới ở giữa màn hình ─────────────────────────
         this.setOnAction(e -> {
             Task task = taskService.createTask();
             task.setLayoutX(SCREEN_W / 2 - 100);

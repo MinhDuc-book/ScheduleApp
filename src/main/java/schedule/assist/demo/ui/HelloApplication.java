@@ -11,6 +11,7 @@ import javafx.scene.control.Label;
 import javafx.scene.paint.Color;
 import javafx.scene.effect.DropShadow;
 import javafx.stage.Stage;
+import javafx.stage.StageStyle;
 import schedule.assist.demo.service.TaskServiceImpl;
 import schedule.assist.demo.ui.AddTaskButton;
 import schedule.assist.demo.ui.Week;
@@ -36,12 +37,13 @@ public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) {
         root = new AnchorPane();
-        root.setStyle("-fx-background-color: #64748B;");
+        root.setStyle("-fx-background-color: #0A192F;");
 
         TaskService taskService = new TaskServiceImpl(root, taskRepository, taskList);
 
         Week week = new Week();
         AddTaskButton buttonAddTask = new AddTaskButton(taskService);
+        StopButton stopButton = new StopButton(taskService);
 
         HBox weekCard = week.createWeekView();
         root.getChildren().add(weekCard);
@@ -56,9 +58,14 @@ public class HelloApplication extends Application {
         buttonAddTask.setLayoutY(SCREEN_H - 550);
         root.getChildren().add(buttonAddTask);
 
-        stage.setScene(new Scene(root));
+        stopButton.setLayoutX(50);
+        stopButton.setLayoutY(SCREEN_H + 100);
+        root.getChildren().add(stopButton);
+
+        Scene scene = new Scene(root);
+        stage.initStyle(StageStyle.TRANSPARENT);
         stage.setMaximized(true);
-        stage.setTitle("Schedule Assistant");
+        stage.setScene(scene);
         stage.show();
 
         // Khi đóng app — save toàn bộ list
@@ -67,3 +74,5 @@ public class HelloApplication extends Application {
         });
     }
 }
+
+//jpackage --type app-image --name ScheduleAssistant --input target --main-jar demo-1.0-SNAPSHOT.jar --main-class schedule.assist.demo.ui.Launcher --dest release_folde

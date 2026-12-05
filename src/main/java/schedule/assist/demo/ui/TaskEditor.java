@@ -140,6 +140,7 @@ public class TaskEditor {
 
         close(true); // đóng overlay và restore task
         task.onSnap.run();
+
     }
 
     // ── Đóng overlay; restoreTask = true thì thêm lại task vào root ──

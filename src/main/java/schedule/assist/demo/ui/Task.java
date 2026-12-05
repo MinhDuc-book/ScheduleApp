@@ -20,8 +20,11 @@ public class Task extends VBox {
     protected String noteOfTask  = "Note";
     protected String dayOfWeek = "";
 
-    protected String colorTaskSchool = "-fx-background-color: #3B82F6;";
-    protected String colorTaskHome   = "-fx-background-color: #F59E0B;";
+    protected String colorTaskSchool = "-fx-background-color: #263238;";
+    protected String colorTaskHome   = "-fx-background-color: #263238;";
+
+    protected String borderSchool = "#00E8FF"; // cyan
+    protected String borderHome   = "#B48EFF"; // tím nhạt
 
     protected static final double NORMAL_SPACING = 6;
     protected static final double EDIT_SPACING   = 12;
@@ -36,8 +39,9 @@ public class Task extends VBox {
 
     public String BASE_STYLE =
             "-fx-background-radius: 14;" +
-                    "-fx-border-radius: 16;" +
-                    "-fx-padding: 12;" +
+                    "-fx-padding: 12 14;" +
+                    "-fx-border-radius: 14;" +
+                    "-fx-border-width: 1.5;" +
                     "-fx-cursor: hand;";
 
     public String SCALE_STYLE =
@@ -91,17 +95,31 @@ public class Task extends VBox {
 
     public String setColorFromPlace() {
         if (placeofTask.contains("Home")) {
-            return colorTaskHome + BASE_STYLE;
+            // Home: nền tím đậm, viền tím nhạt
+            return colorTaskHome +
+                    "-fx-border-color: " + borderHome + ";" +
+                    BASE_STYLE;
         }
-        return colorTaskSchool + BASE_STYLE;
+        // School/default: nền xanh đậm, viền cyan
+        return colorTaskSchool +
+                "-fx-border-color: " + borderSchool + ";" +
+                BASE_STYLE;
     }
+
 
     protected void applyGlow() {
         DropShadow glow = new DropShadow();
         glow.setOffsetX(0);
-        glow.setOffsetY(1);
-        glow.setRadius(20);
-        glow.setSpread(0.0);
+        glow.setOffsetY(0);
+        glow.setRadius(6);
+        glow.setSpread(0.6);
+
+        if (placeofTask.contains("Home")) {
+            glow.setColor(Color.web("#B48EFF", 0.8));
+        } else {
+            glow.setColor(Color.web("#00E8FF", 0.8));
+        }
+
         this.setEffect(glow);
     }
 
@@ -166,19 +184,19 @@ public class Task extends VBox {
         titleLabel.setStyle(
                 "-fx-font-size: 13;" +
                         "-fx-font-weight: bold;" +
-                        "-fx-text-fill: #000000;"
+                        "-fx-text-fill: #FFFFFF;"
         );
 
         timeLabel = new Label("🕐 " + timeOfTask);
         timeLabel.setStyle(
                 "-fx-font-size: 12;" +
-                        "-fx-text-fill: #000000;"
+                        "-fx-text-fill: #FFFFFF;"
         );
 
         placeLabel = new Label("📍 " + placeofTask);
         placeLabel.setStyle(
                 "-fx-font-size: 12;" +
-                        "-fx-text-fill: #000000;"
+                        "-fx-text-fill: #FFFFFF;"
         );
 
         this.setPrefSize(TASK_WIDTH, TASK_HEIGHT);

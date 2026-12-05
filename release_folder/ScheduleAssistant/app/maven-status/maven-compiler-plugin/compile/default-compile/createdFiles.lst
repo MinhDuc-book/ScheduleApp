@@ -1,5 +1,6 @@
 schedule\assist\demo\ui\HelloApplication.class
 schedule\assist\demo\repository\TaskRepository.class
+schedule\assist\demo\ui\StopButton.class
 schedule\assist\demo\ui\TaskEditor.class
 schedule\assist\demo\service\TaskService.class
 schedule\assist\demo\ui\Launcher.class

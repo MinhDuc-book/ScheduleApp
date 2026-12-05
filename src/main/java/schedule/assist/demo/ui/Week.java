@@ -2,9 +2,11 @@ package schedule.assist.demo.ui;
 
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
+import javafx.scene.effect.DropShadow;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import javafx.scene.control.Label;
+import javafx.scene.paint.Color;
 
 import java.time.LocalDate;
 import java.time.DayOfWeek;
@@ -40,7 +42,7 @@ public class Week {
 
         if (isToday) {
             card.setStyle(
-                    "-fx-background-color: #EBF4FF;" +
+                    "-fx-background-color: #2A3D4AFF;" +
                             "-fx-background-radius: 10;" +
                             "-fx-border-color: #4A90E2;" +
                             "-fx-border-radius: 10;" +
@@ -49,21 +51,29 @@ public class Week {
             );
         } else {
             card.setStyle(
-                    "-fx-background-color: white;" +
+                    "-fx-background-color: #2A3D4AFF;" +
                             "-fx-background-radius: 10;" +
-                            "-fx-border-color: #ddd;" +
+                            "-fx-border-color: #00E8FF;" +   // viền cyan giống task
                             "-fx-border-radius: 10;" +
                             "-fx-border-width: 1;" +
                             "-fx-padding: 10;"
             );
         }
 
+        DropShadow glow = new DropShadow();
+        glow.setColor(Color.web("#00E8FF", 0.5)); // cyan, 50% opacity
+        glow.setOffsetX(0);
+        glow.setOffsetY(0);
+        glow.setRadius(15);
+        glow.setSpread(0.2); // nhẹ hơn task (task là 0.9) để không bị chói
+        card.setEffect(glow);
+
         // Label tên thứ
         Label dayLabel = new Label(dayName);
         dayLabel.setStyle(
                 "-fx-font-weight: bold;" +
                         "-fx-font-size: 14px;" +
-                        "-fx-text-fill: " + (isToday ? "#4A90E2" : "#2c3e50") + ";"
+                        "-fx-text-fill: " + (isToday ? "white" : "white") + ";"
         );
 
         // Label số ngày / tháng

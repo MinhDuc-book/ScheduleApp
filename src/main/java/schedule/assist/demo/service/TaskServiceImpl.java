@@ -135,7 +135,7 @@ public class TaskServiceImpl implements TaskService {
         task.onSnap = () -> {reflowColumn(task.getDayOfWeek());};
         root.getChildren().add(task);
         taskList.add(task);
-
+        openEditor(task);
         return task;
     }
 
