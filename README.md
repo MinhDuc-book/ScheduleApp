@@ -109,50 +109,6 @@ demo/
 
 ---
 
-## Installation and Execution
-
-### Prerequisites
-- **JDK 25** (matching `<source>25</source>` and `<target>25</target>` in `pom.xml`), with `JAVA_HOME` pointing to your JDK 25 installation.
-- **Internet connection** on first build to download Maven dependencies (handled automatically by the bundled Maven Wrapper `mvnw.cmd` / `mvnw`).
-- **Windows, macOS, or Linux** desktop environment capable of running JavaFX 21.
-
-### Build the Project
-
-Run from inside the `demo` directory:
-
-**Windows (PowerShell):**
-```powershell
-cd D:\AAMduwccc\project\Java\ScheduleAssistant\demo
-.\mvnw.cmd clean package
-```
-
-**macOS / Linux:**
-```bash
-cd /path/to/ScheduleAssistant/demo
-./mvnw clean package
-```
-
-This compiles all classes and produces the executable shaded JAR at `target/demo-1.0-SNAPSHOT.jar`.
-
-### Run the Application
-
-Choose one of the following verified methods from the `demo` directory:
-
-1. **Run via JavaFX Maven Plugin:**
-   ```powershell
-   .\mvnw.cmd javafx:run
-   ```
-2. **Run the Packaged Shaded JAR:**
-   ```powershell
-   java -jar target\demo-1.0-SNAPSHOT.jar
-   ```
-3. **Run the Pre-Built Windows App Image (if generated via `jpackage`):**
-   Launch `release_folder\ScheduleAssistant\ScheduleAssistant.exe`.
-
-> **Data Storage Note:** On startup, `DataManager.resolveDefaultPath()` automatically locates an existing non-empty `my_tasks.json` in the current working directory, in `./demo/my_tasks.json`, or in the parent directory of the compiled JAR/classes.
-
----
-
 ## Documentation Navigation
 
 - **[HowToUse.md](HowToUse.md)** — Complete step-by-step user manual covering every UI control, task workflow, conflict handling, search/filtering, keyboard shortcuts, and troubleshooting.
@@ -162,14 +118,3 @@ Choose one of the following verified methods from the `demo` directory:
   - [Sequence Diagrams](Chart.md#3-sequence-diagrams) (7 end-to-end feature execution flows)
   - [State Machine Diagrams](Chart.md#4-state-machine-diagrams) (4 lifecycle & UI state machines)
 
----
-
-## Contribution and Maintenance
-
-1. **Respect Layer Boundaries**:
-   - Keep pure scheduling rules and persistence logic inside `model`, `repository`, `util`, and headless `TaskManager` / `ScheduleConflictDetector`.
-   - Keep JavaFX layout and presentation inside `ui` and [styles.css](src/main/resources/schedule/assist/demo/styles.css).
-2. **Preserve Backward-Compatible Storage**:
-   - Do not rename existing Gson field names in `TaskModel` (`titleTask`, `timeOfTask`, `placeofTask`, `noteOfTask`, `dayOfWeek`, `layoutX`, `layoutY`, `id`) without implementing a safe migration.
-3. **Keep Documentation Synchronized**:
-   - When adding or modifying features, update `HowToUse.md`, the relevant Mermaid diagrams under `docs/diagrams/`, and the index in `Chart.md`.
